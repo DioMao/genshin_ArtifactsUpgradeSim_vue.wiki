@@ -1,4 +1,4 @@
-- 开始项目
+- [开始项目](https://github.com/DioMao/genshin_ArtifactsUpgradeSim_vue/wiki/%E5%BC%80%E5%A7%8B%E9%A1%B9%E7%9B%AE)
 - 模拟器接口
   - 圣遗物
   - 人物装备
